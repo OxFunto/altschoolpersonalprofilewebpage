@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.grid-container {
+    display: grid;
+    max-width: 1000px;
+    margin: 0 auto;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+}
+
+.user-container {
+    background-color: cyan;
+    padding: 15px;
+    grid-column: span 2;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+.circle {
+   border: solid 3px black;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+}
+
+.intro {
+    flex: 1;
+}
+
+.hobbies, .aspirations {
+    background-color: cyan;
+    color: black;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .user-container {
+        flex-direction: column;
+        text-align: center;
+        grid-column: span 1;
+    }
+}
+
